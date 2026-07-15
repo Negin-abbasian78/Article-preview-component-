@@ -1,0 +1,95 @@
+
+body{
+    background-color: hsl(210deg 23% 84%);
+}
+section{
+    max-width: 50%;
+    margin: 14rem auto;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    position: relative;
+    background-color: white;
+    border-radius: 0.5rem;
+    padding-right: 1.5rem;
+}
+.content-header__text{
+    color: rgb(56, 55, 55);
+    font-size: large;
+}
+.content-left__mid{
+    font-size: small;
+    font-weight: 200;
+    color: gray;
+}
+
+.img-right{
+    width:18rem ;
+}
+.content-left__share{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+.pro-share{  
+     width: 2rem;
+    height: 2rem;
+    border-radius: 1rem;}
+    
+.content-pro{
+        display: flex;
+        gap: 1rem;
+ 
+    }
+    .content-pro__texts{
+        display: flex;
+        flex-direction: column;
+    }
+    .info-share{
+        color: rgb(56, 55, 55);
+    }
+    .subject-share{
+        color: gray;
+        font-size: small;
+    }
+    .button-share{
+        background-color: rgb(204, 216, 216);
+        border-radius: 10px;
+        padding: 3px;
+        margin-right: 1.7rem;
+
+    }
+    .button-share.active{
+        background-color: #48556a;
+    }
+.icone-share{
+    width: 1rem;
+    height: 1rem;
+    color: #625f55;
+    }
+.share-box{
+    position: absolute;
+    right: -6rem;
+    bottom: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: 3s;
+    background-color: #48556a;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    }
+    .share-box.active{
+        opacity: 1;
+        visibility: visible;
+    }
+    .icone-share__button{
+        color: white;
+    }
